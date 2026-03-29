@@ -1,26 +1,156 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-navy:          #080D1A;
+  --color-navy-card:     #0D1428;
+  --color-navy-light:    #162040;
+  --color-gold:          #C9A84C;
+  --color-gold-light:    #E8C97A;
+  --color-gold-dim:      #7A6230;
+  --color-crimson:       #7A1515;
+  --color-crimson-mid:   #A01E1E;
+  --color-crimson-light: #C0392B;
+  --color-cream:         #F0E6C8;
+  --color-cream-muted:   #A89878;
+  --color-cream-dim:     #5C4E35;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #080D1A;
+  color: #F0E6C8;
+  font-family: var(--font-garamond, 'EB Garamond', Georgia, serif);
+  font-size: 18px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Atmospheric background glow */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 15% 70%, rgba(122, 21, 21, 0.06) 0%, transparent 100%),
+    radial-gradient(ellipse 50% 40% at 85% 15%, rgba(201, 168, 76, 0.05) 0%, transparent 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar        { width: 5px; }
+::-webkit-scrollbar-track  { background: #080D1A; }
+::-webkit-scrollbar-thumb  { background: rgba(201,168,76,0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(201,168,76,0.45); }
+
+/* Selection */
+::selection {
+  background: rgba(201, 168, 76, 0.2);
+  color: #F0E6C8;
+}
+
+/* Font helpers */
+.font-display {
+  font-family: var(--font-cinzel, 'Cinzel', 'Trajan Pro', serif);
+}
+.font-body {
+  font-family: var(--font-garamond, 'EB Garamond', Georgia, serif);
+}
+
+/* Gold hairline rule */
+.gold-rule {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(201, 168, 76, 0.45),
+    rgba(201, 168, 76, 0.45),
+    transparent
+  );
+}
+
+/* Card hover glow */
+.parish-card {
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.parish-card:hover {
+  box-shadow:
+    0 0 0 1px rgba(201, 168, 76, 0.35),
+    0 10px 40px rgba(0, 0, 0, 0.5),
+    0 0 60px rgba(201, 168, 76, 0.05);
+}
+
+/* ── Dual range slider ──────────────────────────────────────────────────── */
+.time-range-input {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 100%;
+  background: transparent;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  margin: 0;
+}
+.time-range-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  pointer-events: all;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #C9A84C;
+  border: 2px solid #E8C97A;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(201,168,76,0.4);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.time-range-input::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 14px rgba(201,168,76,0.65);
+}
+.time-range-input::-moz-range-thumb {
+  pointer-events: all;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #C9A84C;
+  border: 2px solid #E8C97A;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(201,168,76,0.4);
+}
+.time-range-input::-webkit-slider-runnable-track { background: transparent; }
+.time-range-input::-moz-range-track { background: transparent; }
+
+/* ── Leaflet overrides ──────────────────────────────────────────────────── */
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+.leaflet-popup-content {
+  margin: 0 !important;
+}
+.leaflet-container {
+  font-family: var(--font-garamond, Georgia, serif) !important;
+}
+
+/* ── Subtle grid overlay for hero */
+.cathedral-grid {
+  background-image:
+    repeating-linear-gradient(0deg,  transparent, transparent 79px, rgba(201,168,76,0.025) 79px, rgba(201,168,76,0.025) 80px),
+    repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(201,168,76,0.025) 79px, rgba(201,168,76,0.025) 80px);
 }

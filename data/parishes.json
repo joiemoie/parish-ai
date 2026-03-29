@@ -1,0 +1,458 @@
+[
+  {
+    "name": "Cathedral Basilica of Saint Joseph",
+    "website": "http://www.stjosephcathedral.org",
+    "address": "80 South Market St.",
+    "city": "San Jose",
+    "zip": "95113",
+    "phone": "408-283-8100"
+  },
+  {
+    "name": "Catholic Community at Stanford",
+    "website": "https://web.stanfordcatholic.org/",
+    "address": "P.O. Box 20301",
+    "city": "Palo Alto",
+    "zip": "94309",
+    "phone": "650-725-0080"
+  },
+  {
+    "name": "Christ the King Parish",
+    "website": "http://ctksj.org/",
+    "address": "5284 Monterey Rd.",
+    "city": "San Jose",
+    "zip": "95111",
+    "phone": "408-362-9958"
+  },
+  {
+    "name": "Church of the Ascension",
+    "website": "https://www.ascensionsaratoga.org/",
+    "address": "12033 Miller Ave",
+    "city": "Saratoga",
+    "zip": "95070",
+    "phone": "408-725-3939"
+  },
+  {
+    "name": "Church of the Resurrection",
+    "website": "https://www.resurrection-church.org/",
+    "address": "725 Cascade Dr.",
+    "city": "Sunnyvale",
+    "zip": "94087",
+    "phone": "408-245-5554"
+  },
+  {
+    "name": "Church of the Transfiguration",
+    "website": "https://www.sanjosetransfig.org/",
+    "address": "4325 Jarvis Ave",
+    "city": "San Jose",
+    "zip": "95118",
+    "phone": "669-274-6530"
+  },
+  {
+    "name": "Five Wounds Portuguese National Parish",
+    "website": "http://www.fivewoundschurch.org",
+    "address": "1375 East Santa Clara St.",
+    "city": "San Jose",
+    "zip": "95116",
+    "phone": "408-292-2123"
+  },
+  {
+    "name": "Holy Cross Parish",
+    "website": "https://holycrosssj.org/",
+    "address": "580 East Jackson St.",
+    "city": "San Jose",
+    "zip": "95112",
+    "phone": "408-294-2440"
+  },
+  {
+    "name": "Holy Family Parish",
+    "website": "http://www.holyfamilysanjose.org",
+    "address": "4848 Pearl Ave",
+    "city": "San Jose",
+    "zip": "95136",
+    "phone": "408-265-4040"
+  },
+  {
+    "name": "Holy Korean Martyrs Catholic Church",
+    "website": "http://www.sjkoreancatholic.org",
+    "address": "1523 McLaughlin Ave",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-734-9721"
+  },
+  {
+    "name": "Holy Spirit Parish",
+    "website": "http://www.holyspiritchurch.org",
+    "address": "1200 Redmond Ave,",
+    "city": "San Jose",
+    "zip": "95120",
+    "phone": "408-997-5101"
+  },
+  {
+    "name": "Immaculate Heart of Mary Oratory",
+    "website": "https://institute-christ-king.org/sanjose-home",
+    "address": "1101 S Winchester Blvd, Unit C",
+    "city": "San Jose",
+    "zip": "95128",
+    "phone": "408-781-9497"
+  },
+  {
+    "name": "Mission Santa Clara de As\u00eds",
+    "website": "https://www.scu.edu/missionchurch/",
+    "address": "500 El Camino Real",
+    "city": "Santa Clara",
+    "zip": "95053",
+    "phone": "408-554-4023"
+  },
+  {
+    "name": "Most Holy Trinity Parish",
+    "website": "https://mhtsj.org/en/",
+    "address": "2040 Nassau Dr.",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-729-0101"
+  },
+  {
+    "name": "Our Lady of Guadalupe Parish",
+    "website": "http://www.olgparishsj.org/",
+    "address": "2020 East San Antonio St.",
+    "city": "San Jose",
+    "zip": "95116",
+    "phone": "408-258-7057"
+  },
+  {
+    "name": "Our Lady of La Vang Parish",
+    "website": "https://www.ourladyoflavangsj.org/",
+    "address": "389 E Santa Clara St,",
+    "city": "San Jose",
+    "zip": "95113",
+    "phone": "408-294-8120"
+  },
+  {
+    "name": "Our Lady of Peace",
+    "website": "https://www.olop-shrine.org/",
+    "address": "2800 Mission College Blvd.",
+    "city": "Santa Clara",
+    "zip": "95054",
+    "phone": "408-988-4585"
+  },
+  {
+    "name": "Our Lady of Refuge",
+    "website": "http://ourladyofrefugesj.org/",
+    "address": "2165 Lucretia Avenue",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-715-2278"
+  },
+  {
+    "name": "Our Lady of the Rosary Church",
+    "website": "https://www.paloaltocatholic.net/",
+    "address": "3233 Cowper St.,",
+    "city": "Palo Alto",
+    "zip": "94306",
+    "phone": ""
+  },
+  {
+    "name": "Our Lady Star of the Sea Parish",
+    "website": "https://www.olsalviso.org/",
+    "address": "1385 Michigan Ave P.O. Box 426",
+    "city": "Alviso",
+    "zip": "95002",
+    "phone": "408-263-2121"
+  },
+  {
+    "name": "Queen of Apostles Parish",
+    "website": "http://www.qofa.org",
+    "address": "4911 Moorpark Ave",
+    "city": "San Jose",
+    "zip": "95129",
+    "phone": "408-253-7560"
+  },
+  {
+    "name": "Sacred Heart of Jesus Parish",
+    "website": "https://sacredheartjesuschurch.org/",
+    "address": "325 Willow St.,",
+    "city": "San Jose",
+    "zip": "95110",
+    "phone": "Call"
+  },
+  {
+    "name": "Sacred Heart Parish",
+    "website": "http://www.sacredheartsaratoga.org",
+    "address": "13716 Saratoga Ave,",
+    "city": "Saratoga",
+    "zip": "95070",
+    "phone": "408-867-3634"
+  },
+  {
+    "name": "Saint Albert the Great Church",
+    "website": "https://www.paloaltocatholic.net/",
+    "address": "1095 Channing Ave.",
+    "city": "Palo Alto",
+    "zip": "94301",
+    "phone": ""
+  },
+  {
+    "name": "Saint Anthony Parish",
+    "website": "http://www.churchstanthony.com",
+    "address": "20101 McKean Rd.,",
+    "city": "San Jose",
+    "zip": "95120",
+    "phone": "408-997-4800"
+  },
+  {
+    "name": "Saint Athanasius Parish",
+    "website": "https://stathanasiusparish.org",
+    "address": "160 North Rengstorff Ave,",
+    "city": "Mountain View",
+    "zip": "94043",
+    "phone": "650-961-8600"
+  },
+  {
+    "name": "Saint Brother Albert Chmielowski Polish Mission",
+    "website": "http://www.saintalbert.us/",
+    "address": "10250 Clayton Rd.",
+    "city": "San Jose",
+    "zip": "95127",
+    "phone": "408-251-8490"
+  },
+  {
+    "name": "Saint Catherine of Alexandria Parish",
+    "website": "http://www.stca.org",
+    "address": "17400 Peak Ave,",
+    "city": "Morgan Hill",
+    "zip": "95037",
+    "phone": "408-779-3959"
+  },
+  {
+    "name": "Saint Christopher Parish",
+    "website": "https://saintchris.com/",
+    "address": "1576 Curtner Ave.",
+    "city": "San Jose",
+    "zip": "95125",
+    "phone": "408-269-2226"
+  },
+  {
+    "name": "Saint Clare Parish",
+    "website": "http://www.stclareparish.org/",
+    "address": "725 Washington St.",
+    "city": "Santa Clara",
+    "zip": "95050",
+    "phone": "408-248-7786"
+  },
+  {
+    "name": "Saint Cyprian Parish",
+    "website": "http://www.saintcyprian.org",
+    "address": "195 Leota Ave",
+    "city": "Sunnyvale",
+    "zip": "94086",
+    "phone": "408-739-8506"
+  },
+  {
+    "name": "Saint Elizabeth of Portugal Parish",
+    "website": "https://stelizabethmilpitas.org/",
+    "address": "750 Sequoia Dr.",
+    "city": "Milpitas",
+    "zip": "95035",
+    "phone": "408-262-8100"
+  },
+  {
+    "name": "Saint Frances Cabrini Parish",
+    "website": "http://www.sfcabrini.org",
+    "address": "15333 Woodard Rd.",
+    "city": "San Jose",
+    "zip": "95124",
+    "phone": "408-879-1120"
+  },
+  {
+    "name": "Saint Francis of Assisi Parish",
+    "website": "http://www.sfoasj.com/",
+    "address": "5111 San Felipe Rd.",
+    "city": "San Jose",
+    "zip": "95135",
+    "phone": "408-223-1562"
+  },
+  {
+    "name": "Saint John the Baptist Parish",
+    "website": "http://www.sjbparish.org",
+    "address": "350 South Abel St.",
+    "city": "Milpitas",
+    "zip": "95035",
+    "phone": "408-262-2546"
+  },
+  {
+    "name": "Saint John Vianney Parish",
+    "website": "https://sjvnews.net/",
+    "address": "4600 Hyland Ave",
+    "city": "San Jose",
+    "zip": "95127",
+    "phone": "408-258-7832"
+  },
+  {
+    "name": "Saint Joseph of Cupertino Parish",
+    "website": "https://stjosephcupertino.org/",
+    "address": "10110 North DeAnza Blvd.",
+    "city": "Cupertino",
+    "zip": "95014",
+    "phone": "408-252-7653"
+  },
+  {
+    "name": "Saint Joseph Parish",
+    "website": "http://www.sjpmv.org",
+    "address": "582 Hope St.",
+    "city": "Mountain View",
+    "zip": "94041",
+    "phone": "650-967-3831"
+  },
+  {
+    "name": "Saint Julie Billiart Parish",
+    "website": "https://stjulies-www.dsj.org/",
+    "address": "6410 Cottle Rd.",
+    "city": "San Jose",
+    "zip": "95119",
+    "phone": "408-629-3030"
+  },
+  {
+    "name": "Saint Justin Parish",
+    "website": "http://www.st-justin.org",
+    "address": "2655 Homestead Rd.,",
+    "city": "Santa Clara",
+    "zip": "95051",
+    "phone": "408-296-1193"
+  },
+  {
+    "name": "Saint Lawrence the Martyr Parish",
+    "website": "http://www.saintlawrence.org",
+    "address": "1971 Saint Lawrence Dr.",
+    "city": "Santa Clara",
+    "zip": "95051",
+    "phone": "408-296-3000"
+  },
+  {
+    "name": "Saint Leo the Great Parish",
+    "website": "https://stleochurchsj.org/",
+    "address": "88 Race St.",
+    "city": "San Jose",
+    "zip": "95126",
+    "phone": "408-293-3503"
+  },
+  {
+    "name": "Saint Lucy Parish",
+    "website": "http://www.stlucy-campbell.org",
+    "address": "2350 Winchester Blvd.",
+    "city": "Campbell",
+    "zip": "95008",
+    "phone": "408-378-2464"
+  },
+  {
+    "name": "Saint Maria Goretti Parish",
+    "website": "https://www.smgsj.org/",
+    "address": "2980 Senter Rd.",
+    "city": "San Jose",
+    "zip": "95111",
+    "phone": "408-363-2300"
+  },
+  {
+    "name": "Saint Martin of Tours Parish",
+    "website": "http://www.stmartin.org",
+    "address": "200 O'Connor Dr.",
+    "city": "San Jose",
+    "zip": "95128",
+    "phone": "408-294-8953"
+  },
+  {
+    "name": "Saint Martin Parish",
+    "website": "http://smswww.dsj.org/",
+    "address": "590 Central Ave",
+    "city": "Sunnyvale",
+    "zip": "94086",
+    "phone": "408-736-3725"
+  },
+  {
+    "name": "Saint Mary of the Assumption Croatian Mission",
+    "website": "https://croatianchurchsj.org/",
+    "address": "901 Lincoln Ave",
+    "city": "San Jose",
+    "zip": "95126",
+    "phone": "408-279-0279"
+  },
+  {
+    "name": "Saint Mary of the Immaculate Conception Parish",
+    "website": "http://www.stmaryslg.org/",
+    "address": "219 Bean Ave",
+    "city": "Los Gatos",
+    "zip": "95030",
+    "phone": "408-354-3726"
+  },
+  {
+    "name": "Saint Mary Parish",
+    "website": "http://smpgilroy.org/",
+    "address": "11 First St.",
+    "city": "Gilroy",
+    "zip": "95020",
+    "phone": "408-847-5151"
+  },
+  {
+    "name": "Saint Nicholas Church",
+    "website": "https://stnicholasandstwilliam.org/",
+    "address": "473 Lincoln Ave, Los Altos",
+    "city": "Los Altos",
+    "zip": "94022",
+    "phone": "650-948-2158"
+  },
+  {
+    "name": "Saint Simon Parish",
+    "website": "https://stsimon.church/",
+    "address": "1860 Grant Rd.",
+    "city": "Los Altos",
+    "zip": "94024",
+    "phone": "650-880-1401"
+  },
+  {
+    "name": "Saint Thomas Aquinas",
+    "website": "http://www.paloaltocatholic.net/",
+    "address": "3290 Middlefield Rd.",
+    "city": "Palo Alto",
+    "zip": "94036",
+    "phone": "650-494-2496"
+  },
+  {
+    "name": "Saint Thomas of Canterbury Parish",
+    "website": "https://www.stthomassj.org",
+    "address": "1522 McCoy Ave",
+    "city": "San Jose",
+    "zip": "95130",
+    "phone": "408-378-1595"
+  },
+  {
+    "name": "Saint Victor",
+    "website": "https://www.stvictorchurch.org/",
+    "address": "3108 Sierra Rd.",
+    "city": "San Jose",
+    "zip": "95132",
+    "phone": "408-251-7055"
+  },
+  {
+    "name": "Saint William Church",
+    "website": "https://www.stnicholasandwilliam.org/",
+    "address": "611 South El Monte Rd.",
+    "city": "Los Altos",
+    "zip": "94022",
+    "phone": "650-559-2080"
+  },
+  {
+    "name": "San Jose Chinese Catholic Mission",
+    "website": "https://sjccm.com",
+    "address": "941 Lexington Street",
+    "city": "Santa Clara",
+    "zip": "95050",
+    "phone": "(408) 758-8917"
+  },
+  {
+    "name": "Santa Teresa Parish",
+    "website": "http://SantaTeresaChurch.com",
+    "address": "794 Calero Ave",
+    "city": "San Jose",
+    "zip": "95123",
+    "phone": "408-629-7777"
+  }
+]

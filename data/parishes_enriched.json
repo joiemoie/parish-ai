@@ -1,0 +1,4487 @@
+[
+  {
+    "name": "Cathedral Basilica of Saint Joseph",
+    "website": "http://www.stjosephcathedral.org",
+    "address": "80 South Market St.",
+    "city": "San Jose",
+    "zip": "95113",
+    "phone": "408-283-8100",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:05 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "Bilingual",
+        "notes": "Adoration to follow mass until midnight. Adoration will close with Night Prayer."
+      },
+      {
+        "day": "Good Friday",
+        "time": "12:00 PM",
+        "language": "Bilingual",
+        "notes": "Stations of the Cross"
+      },
+      {
+        "day": "Good Friday",
+        "time": "1:00 PM",
+        "language": "English",
+        "notes": "Prayer/Meditation"
+      },
+      {
+        "day": "Good Friday",
+        "time": "2:00 PM",
+        "language": "English",
+        "notes": "Liturgy of the Lord's Passion - Liturgy of the Word, Adoration of the Cross and Holy Communion"
+      },
+      {
+        "day": "Good Friday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "Celebraci\u00f3n de la Pasi\u00f3n del Se\u00f1or - Liturgia de la Palabra, Adoraci\u00f3n de la Cruz, y Comuni\u00f3n"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Bilingual"
+    ],
+    "confession_times": [
+      "Monday-Friday 11:30 AM-12:00 PM",
+      "Saturday 3:30 PM-4:00 PM"
+    ],
+    "livestream_url": "https://www.facebook.com/St.JosephCathedralBasilica/videos",
+    "lat": 37.3340969,
+    "lng": -121.8904833
+  },
+  {
+    "name": "Catholic Community at Stanford",
+    "website": "https://web.stanfordcatholic.org/",
+    "address": "P.O. Box 20301",
+    "city": "Palo Alto",
+    "zip": "94309",
+    "phone": "650-725-0080",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Memorial Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "4:30 PM",
+        "language": "English",
+        "notes": "Memorial Church, livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 PM",
+        "language": "English",
+        "notes": "Memorial Church"
+      },
+      {
+        "day": "Daily",
+        "time": "12:30 PM",
+        "language": "English",
+        "notes": "Memorial Church (Wednesday in Old Union 3rd Floor Sanctuary)"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Tuesday 9:00 PM Memorial Church",
+      "Thursday 9:00 PM Old Union 3rd Floor",
+      "Friday 1:00-3:00 PM Old Union 3rd Floor",
+      "By appointment"
+    ],
+    "livestream_url": "https://www.youtube.com/@CatholicCommunityatStanford",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "name": "Christ the King Parish",
+    "website": "http://ctksj.org/",
+    "address": "5284 Monterey Rd.",
+    "city": "San Jose",
+    "zip": "95111",
+    "phone": "408-362-9958",
+    "mass_times": [
+      {
+        "day": "Monday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "9:00 AM",
+        "language": "Spanish-English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "9:00 AM",
+        "language": "Spanish-English",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "9:00 AM",
+        "language": "Vietnamese-English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "9:00 AM",
+        "language": "Vietnamese-English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "7:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "3:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Vietnamese"
+    ],
+    "confession_times": [
+      "Monday 9:30 AM English",
+      "Tuesday 9:30 AM English/Spanish",
+      "Wednesday 9:30 AM English/Spanish",
+      "Thursday 9:30 AM English/Vietnamese",
+      "Friday 9:30 AM English/Vietnamese",
+      "Saturday 3:30 PM English/Vietnamese"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCPZWq8te2lmCJ42NJ97IopA",
+    "lat": 37.2603916,
+    "lng": -121.8078876
+  },
+  {
+    "name": "Church of the Ascension",
+    "website": "https://www.ascensionsaratoga.org/",
+    "address": "12033 Miller Ave",
+    "city": "Saratoga",
+    "zip": "95070",
+    "phone": "408-725-3939",
+    "mass_times": [
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM - 4:45 PM"
+    ],
+    "livestream_url": null,
+    "lat": 37.292718,
+    "lng": -122.0149414
+  },
+  {
+    "name": "Church of the Resurrection",
+    "website": "https://www.resurrection-church.org/",
+    "address": "725 Cascade Dr.",
+    "city": "Sunnyvale",
+    "zip": "94087",
+    "phone": "408-245-5554",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "in Chapel"
+      },
+      {
+        "day": "Tuesday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "in Chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "in Chapel"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00-4:45 PM"
+    ],
+    "livestream_url": null,
+    "lat": 37.3486521,
+    "lng": -122.0421108
+  },
+  {
+    "name": "Church of the Transfiguration",
+    "website": "https://www.sanjosetransfig.org/",
+    "address": "4325 Jarvis Ave",
+    "city": "San Jose",
+    "zip": "95118",
+    "phone": "669-274-6530",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Tuesday-Friday",
+        "time": "8:45 AM",
+        "language": "English",
+        "notes": "Daily Mass"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.2611984,
+    "lng": -121.8914645
+  },
+  {
+    "name": "Five Wounds Portuguese National Parish",
+    "website": "http://www.fivewoundschurch.org",
+    "address": "1375 East Santa Clara St.",
+    "city": "San Jose",
+    "zip": "95116",
+    "phone": "408-292-2123",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "9:00 AM",
+        "language": "Bilingual",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "Portuguese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "Portuguese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "Latin Novus Ordo",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Portuguese",
+      "Bilingual",
+      "Latin"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.3491806,
+    "lng": -121.8640163
+  },
+  {
+    "name": "Holy Cross Parish",
+    "website": "https://holycrosssj.org/",
+    "address": "580 East Jackson St.",
+    "city": "San Jose",
+    "zip": "95112",
+    "phone": "408-294-2440",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "6:00 PM",
+        "language": "Italian",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "Daily"
+      },
+      {
+        "day": "Friday",
+        "time": "6:30 PM",
+        "language": "Spanish",
+        "notes": "Daily"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "6:00 PM",
+        "language": "English",
+        "notes": "Supper of the Lord"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:30 PM",
+        "language": "Spanish",
+        "notes": "Supper of the Lord"
+      },
+      {
+        "day": "Good Friday",
+        "time": "3:00 PM",
+        "language": "English",
+        "notes": "Passion of the Lord"
+      },
+      {
+        "day": "Good Friday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "Passion of the Lord"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Solemn Easter Mass"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "9:30 AM",
+        "language": "Spanish",
+        "notes": "Solemn Easter Mass"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": "Solemn Easter Mass"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": "Solemn Easter Mass"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Italian",
+      "Bilingual"
+    ],
+    "confession_times": [
+      "1st Friday 5:30 PM to 6:30 PM",
+      "Saturday 5:00 PM to 6:00 PM",
+      "Wednesday 6:45 AM to 7:30 AM"
+    ],
+    "livestream_url": null,
+    "lat": 37.3525372,
+    "lng": -121.886846
+  },
+  {
+    "name": "Holy Family Parish",
+    "website": "http://www.holyfamilysanjose.org",
+    "address": "4848 Pearl Ave",
+    "city": "San Jose",
+    "zip": "95136",
+    "phone": "408-265-4040",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "Live streamed"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [],
+    "livestream_url": "https://www.facebook.com/holyfamilysanjose",
+    "lat": 37.2622913,
+    "lng": -121.8625338
+  },
+  {
+    "name": "Holy Korean Martyrs Catholic Church",
+    "website": "http://www.sjkoreancatholic.org",
+    "address": "1523 McLaughlin Ave",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-734-9721",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "Korean",
+        "notes": "Mt. View - St. Joseph Church, 582 Hope St, Mt View"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "Korean",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Monday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "7:30 PM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": "Mt. View"
+      },
+      {
+        "day": "Wednesday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": "except 1st week"
+      },
+      {
+        "day": "Thursday",
+        "time": "7:30 PM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Korean"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.3281233,
+    "lng": -121.8499974
+  },
+  {
+    "name": "Holy Spirit Parish",
+    "website": "http://www.holyspiritchurch.org",
+    "address": "1200 Redmond Ave,",
+    "city": "San Jose",
+    "zip": "95120",
+    "phone": "408-997-5101",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "6:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "No mass on Dec. 24"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Morning Prayer Only"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "School Prayer Service"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Mass of the Lord's Supper / Altar of Repose until 11:00 PM"
+      },
+      {
+        "day": "Good Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Morning Prayer Only"
+      },
+      {
+        "day": "Good Friday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Liturgy of the Lord's Passion"
+      },
+      {
+        "day": "Good Friday",
+        "time": "3:00 PM",
+        "language": "English",
+        "notes": "Stations of the Cross"
+      },
+      {
+        "day": "Good Friday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Liturgy of the Lord's Passion"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Additional to regular schedule"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "Church and School Gym"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM to 4:45 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/@holyspiritchurchSJ",
+    "lat": 37.2288209,
+    "lng": -121.8744189
+  },
+  {
+    "name": "Immaculate Heart of Mary Oratory",
+    "website": "https://institute-christ-king.org/sanjose-home",
+    "address": "1101 S Winchester Blvd, Unit C",
+    "city": "San Jose",
+    "zip": "95128",
+    "phone": "408-781-9497",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Low Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "Low Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15 AM",
+        "language": "English",
+        "notes": "High Mass"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Low Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Low Mass"
+      },
+      {
+        "day": "First Friday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "30 minutes before each Mass"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCP3UYnnLs9gPCnlpaeLm41A",
+    "lat": null,
+    "lng": null
+  },
+  {
+    "name": "Mission Santa Clara de As\u00eds",
+    "website": "https://www.scu.edu/missionchurch/",
+    "address": "500 El Camino Real",
+    "city": "Santa Clara",
+    "zip": "95053",
+    "phone": "408-554-4023",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Student Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": "Student Mass"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Weekday Mass"
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": "Student Mass"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [],
+    "livestream_url": "https://www.youtube.com/channel/UCsii-lMGVZ5tL3lj2No6i7A?sub_confirmation=1",
+    "lat": 37.3505152,
+    "lng": -121.9367171
+  },
+  {
+    "name": "Most Holy Trinity Parish",
+    "website": "https://mhtsj.org/en/",
+    "address": "2040 Nassau Dr.",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-729-0101",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Daily Mass"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": "Except Wednesday"
+      },
+      {
+        "day": "Wednesday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "Mass of Our Lady of Perpetual Help with Novena prayer"
+      },
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": "Vigil Mass, in person and Livestream"
+      },
+      {
+        "day": "Saturday",
+        "time": "6:00 PM",
+        "language": "Spanish",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:15 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:45 PM",
+        "language": "Tagalog/English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "3:45 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "Youth and Young Adult"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Vietnamese",
+      "Spanish",
+      "Tagalog"
+    ],
+    "confession_times": [
+      "Saturday 3:00 PM - 3:30 PM",
+      "First Fridays of each month 8:45 AM",
+      "First Fridays of each month 4:45 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCnueWWy1aYVFcESgtXtY-mw",
+    "lat": 37.3304337,
+    "lng": -121.8273425
+  },
+  {
+    "name": "Our Lady of Guadalupe Parish",
+    "website": "http://www.olgparishsj.org/",
+    "address": "2020 East San Antonio St.",
+    "city": "San Jose",
+    "zip": "95116",
+    "phone": "408-258-7057",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:45 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday",
+        "time": "8:00 AM",
+        "language": "Spanish",
+        "notes": "Liturgy of the Word & Communion"
+      },
+      {
+        "day": "Monday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "Liturgy of the Word & Communion"
+      },
+      {
+        "day": "Tuesday-Friday",
+        "time": "8:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday-Friday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM or by appointment",
+      "Tuesday-Friday after morning Mass and before evening Mass"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UC-nNXTDnw2onxv9PraXFesQ",
+    "lat": 37.3528007,
+    "lng": -121.8453943
+  },
+  {
+    "name": "Our Lady of La Vang Parish",
+    "website": "https://www.ourladyoflavangsj.org/",
+    "address": "389 E Santa Clara St,",
+    "city": "San Jose",
+    "zip": "95113",
+    "phone": "408-294-8120",
+    "mass_times": [
+      {
+        "day": "Monday-Friday",
+        "time": "7:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "6:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English/Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Vietnamese"
+    ],
+    "confession_times": [],
+    "livestream_url": "https://www.youtube.com/@giaoxuucmelavangsanjose8416",
+    "lat": 37.3396641,
+    "lng": -121.8834111
+  },
+  {
+    "name": "Our Lady of Peace",
+    "website": "https://www.olop-shrine.org/",
+    "address": "2800 Mission College Blvd.",
+    "city": "Santa Clara",
+    "zip": "95054",
+    "phone": "408-988-4585",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "2:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "6:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "5:15 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "7:30 PM",
+        "language": "English",
+        "notes": "First Friday"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Sunday: During all Sunday Masses",
+      "Monday: During 12:00 PM & 5:15 PM Mass",
+      "Tuesday-Friday: During the 8:00 AM, 12:00 PM, & 5:15 PM Masses",
+      "Saturday: During the 8:00 AM Mass, 3:30 PM - 5:00 PM, During 5:00 PM & 7:00 PM Masses"
+    ],
+    "livestream_url": null,
+    "lat": 37.3891835,
+    "lng": -121.977293
+  },
+  {
+    "name": "Our Lady of Refuge",
+    "website": "http://ourladyofrefugesj.org/",
+    "address": "2165 Lucretia Avenue",
+    "city": "San Jose",
+    "zip": "95122",
+    "phone": "408-715-2278",
+    "mass_times": [
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday-Friday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": "Liturgy of the Word with Holy Communion"
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "Vietnamese",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Tamil",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "Vietnamese",
+      "Spanish",
+      "English",
+      "Tamil"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.3173288,
+    "lng": -121.8453887
+  },
+  {
+    "name": "Our Lady of the Rosary Church",
+    "website": "https://www.paloaltocatholic.net/",
+    "address": "3233 Cowper St.,",
+    "city": "Palo Alto",
+    "zip": "94306",
+    "phone": "",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil at Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": "Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas (Gregorian Mass)"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Saint Albert the Great"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "12:15 PM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas"
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "During school year at Saint Albert the Great"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 11:30 AM @ Saint Thomas Aquinas",
+      "Saturday 4:30 PM @ Saint Albert the Great"
+    ],
+    "livestream_url": null,
+    "lat": 37.426369,
+    "lng": -122.1241412
+  },
+  {
+    "name": "Our Lady Star of the Sea Parish",
+    "website": "https://www.olsalviso.org/",
+    "address": "1385 Michigan Ave P.O. Box 426",
+    "city": "Alviso",
+    "zip": "95002",
+    "phone": "408-263-2121",
+    "mass_times": [
+      {
+        "day": "Tuesday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Baptisms"
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "language": "Spanish",
+        "notes": "Baptisms"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "By appointment"
+    ],
+    "livestream_url": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "name": "Queen of Apostles Parish",
+    "website": "http://www.qofa.org",
+    "address": "4911 Moorpark Ave",
+    "city": "San Jose",
+    "zip": "95129",
+    "phone": "408-253-7560",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM to 4:45 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UC4UXZRo3c33xF-jjSdmI_Qg",
+    "lat": 37.3152999,
+    "lng": -121.9917278
+  },
+  {
+    "name": "Sacred Heart of Jesus Parish",
+    "website": "https://sacredheartjesuschurch.org/",
+    "address": "325 Willow St.,",
+    "city": "San Jose",
+    "zip": "95110",
+    "phone": "Call",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday-Thursday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "8:00 AM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Tuesday 6:30 PM - 7:30 PM",
+      "By appointment"
+    ],
+    "livestream_url": null,
+    "lat": 37.3171085,
+    "lng": -121.8855315
+  },
+  {
+    "name": "Sacred Heart Parish",
+    "website": "http://www.sacredheartsaratoga.org",
+    "address": "13716 Saratoga Ave,",
+    "city": "Saratoga",
+    "zip": "95070",
+    "phone": "408-867-3634",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Contemporary Music Mass, Live Streamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "Daily Mass"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM - 4:15 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCXXXXXXXXXXXXXXXXXXXXXx",
+    "lat": 37.2682966,
+    "lng": -122.0169756
+  },
+  {
+    "name": "Saint Albert the Great Church",
+    "website": "https://www.paloaltocatholic.net/",
+    "address": "1095 Channing Ave.",
+    "city": "Palo Alto",
+    "zip": "94301",
+    "phone": "",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil at Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": "Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas (Gregorian Mass)"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Saint Albert the Great"
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "Saint Albert the Great (During School Year)"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "12:15 PM",
+        "language": "English",
+        "notes": "Saint Thomas Aquinas"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 11:30 AM @ Saint Thomas Aquinas",
+      "Saturday 4:30 PM @ Saint Albert the Great"
+    ],
+    "livestream_url": null,
+    "lat": 37.4490701,
+    "lng": -122.1452306
+  },
+  {
+    "name": "Saint Anthony Parish",
+    "website": "http://www.churchstanthony.com",
+    "address": "20101 McKean Rd.,",
+    "city": "San Jose",
+    "zip": "95120",
+    "phone": "408-997-4800",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "At historic church in New Almaden"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "At main church on McKean Road"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "At main church on McKean Road; last Sunday of month during summer celebrated outside under oak tree"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Tuesday-Friday at McKean Road church, followed by Holy Rosary"
+      },
+      {
+        "day": "Friday",
+        "time": "6:30 PM",
+        "language": "English",
+        "notes": "First Friday of the month at McKean Road church"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "At McKean Road church; Vigil at Altar of Repose until 11:00 PM"
+      },
+      {
+        "day": "Good Friday",
+        "time": "6:30 PM",
+        "language": "English",
+        "notes": "At McKean Road church; Begins with Stations of the Cross, Adoration of Holy Sepulcher until 11:00 PM"
+      },
+      {
+        "day": "Easter Vigil",
+        "time": "8:30 PM",
+        "language": "English",
+        "notes": "At McKean Road church"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "At McKean Road church; Egg hunt for ages 2-10 after"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.1987704,
+    "lng": -121.8232206
+  },
+  {
+    "name": "Saint Athanasius Parish",
+    "website": "https://stathanasiusparish.org",
+    "address": "160 North Rengstorff Ave,",
+    "city": "Mountain View",
+    "zip": "94043",
+    "phone": "650-961-8600",
+    "mass_times": [
+      {
+        "day": "Monday-Friday",
+        "time": "9:00 AM",
+        "language": "Bilingual",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "6:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "Spanish",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "First Saturday of Month",
+        "time": "9:00 AM",
+        "language": "Bilingual",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "language": "English",
+        "notes": "Novena and Mass to Our Lady of Perpetual Help"
+      },
+      {
+        "day": "Ash Wednesday",
+        "time": "9:00 AM",
+        "language": "Bilingual",
+        "notes": ""
+      },
+      {
+        "day": "Ash Wednesday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Liturgy of the Word with Distribution of Ashes"
+      },
+      {
+        "day": "Ash Wednesday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Ash Wednesday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Bilingual"
+    ],
+    "confession_times": [
+      "Wednesday after 9:00 AM Mass",
+      "Saturday 4:30 PM",
+      "Saturday 6:00 PM"
+    ],
+    "livestream_url": null,
+    "lat": 37.4053344,
+    "lng": -122.0964118
+  },
+  {
+    "name": "Saint Brother Albert Chmielowski Polish Mission",
+    "website": "http://www.saintalbert.us/",
+    "address": "10250 Clayton Rd.",
+    "city": "San Jose",
+    "zip": "95127",
+    "phone": "408-251-8490",
+    "mass_times": [
+      {
+        "day": "Palm Sunday (March 29)",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "with Palm Blessing"
+      },
+      {
+        "day": "Palm Sunday (March 29)",
+        "time": "10:30 AM",
+        "language": "Polish",
+        "notes": "with Palm Procession"
+      },
+      {
+        "day": "Holy Thursday (April 2)",
+        "time": "7:30 PM",
+        "language": "Polish",
+        "notes": "Lord's Last Supper Liturgy"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "3:00 PM",
+        "language": "Polish & English",
+        "notes": "Stations of the Cross and Divine Mercy Chaplet"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "7:30 PM",
+        "language": "Polish",
+        "notes": "Passion of the Lord Liturgy"
+      },
+      {
+        "day": "Holy Saturday (April 4)",
+        "time": "8:00 PM",
+        "language": "Polish",
+        "notes": "Paschal Vigil Liturgy with Resurrection Procession"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "7:00 AM",
+        "language": "Polish",
+        "notes": "Resurrection Mass"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "10:30 AM",
+        "language": "Polish",
+        "notes": ""
+      },
+      {
+        "day": "Easter Monday (April 6)",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Monday (April 6)",
+        "time": "7:30 PM",
+        "language": "Polish",
+        "notes": ""
+      },
+      {
+        "day": "Divine Mercy Sunday (April 12)",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Divine Mercy Sunday (April 12)",
+        "time": "10:30 AM",
+        "language": "Polish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday (Lent)",
+        "time": "5:30 PM",
+        "language": "Polish",
+        "notes": "with retreat instruction"
+      },
+      {
+        "day": "Sunday (Lent)",
+        "time": "10:30 AM",
+        "language": "Polish",
+        "notes": "with retreat instruction"
+      },
+      {
+        "day": "Friday (Lent)",
+        "time": "3:00 PM",
+        "language": "English",
+        "notes": "Stations of the Cross"
+      }
+    ],
+    "languages": [
+      "English",
+      "Polish"
+    ],
+    "confession_times": [
+      "March 27 (Friday) 6:30 PM - 7:30 PM",
+      "March 28 (Saturday) 5:00 PM - 5:30 PM",
+      "March 29 (Palm Sunday) after 10:30 AM Mass",
+      "March 30 (Holy Monday) 7:00 AM - 7:30 AM",
+      "March 31 (Holy Tuesday) 7:00 AM - 7:30 AM",
+      "April 1 (Holy Wednesday) 7:00 PM - 7:30 PM",
+      "April 2 (Holy Thursday) 9:00 PM - 10:00 PM",
+      "April 3 (Good Friday) 9:00 PM - 10:00 PM",
+      "Sunday 10:00 AM (during Lent retreat)"
+    ],
+    "livestream_url": null,
+    "lat": 37.3583953,
+    "lng": -121.8087753
+  },
+  {
+    "name": "Saint Catherine of Alexandria Parish",
+    "website": "http://www.stca.org",
+    "address": "17400 Peak Ave,",
+    "city": "Morgan Hill",
+    "zip": "95037",
+    "phone": "408-779-3959",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "Daily Mass"
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "language": "Spanish",
+        "notes": "Daily Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:15 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:45 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15 PM",
+        "language": "Spanish",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [],
+    "livestream_url": "https://www.youtube.com/channel/UC-dt9UUFhdQ26IBrVr9IyfQ",
+    "lat": 37.1251871,
+    "lng": -121.6602228
+  },
+  {
+    "name": "Saint Christopher Parish",
+    "website": "https://saintchris.com/",
+    "address": "1576 Curtner Ave.",
+    "city": "San Jose",
+    "zip": "95125",
+    "phone": "408-269-2226",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "1st Saturday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Mass with Anointing of the Sick"
+      },
+      {
+        "day": "Holy Thursday (April 2)",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": "Mass of the Lord's Supper"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Morning Prayer in the Church"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Noon Quiet Reflection"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "1:00 PM",
+        "language": "English",
+        "notes": "Stations of the Cross"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "2:00 PM",
+        "language": "English",
+        "notes": "Passion of Our Lord Jesus Christ"
+      },
+      {
+        "day": "Good Friday (April 3)",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Stations of the Cross"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "In the Church and in Healy Hall"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "In the Church and in Healy Hall"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "In the Church and in Healy Hall"
+      },
+      {
+        "day": "Easter Sunday (April 5)",
+        "time": "12:30 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "1st Saturday 10:00 AM - 11:00 AM",
+      "By appointment: (408) 269-2226"
+    ],
+    "livestream_url": null,
+    "lat": 37.2840291,
+    "lng": -121.9031473
+  },
+  {
+    "name": "Saint Clare Parish",
+    "website": "http://www.stclareparish.org/",
+    "address": "725 Washington St.",
+    "city": "Santa Clara",
+    "zip": "95050",
+    "phone": "408-248-7786",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Portuguese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "Children's Liturgy"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "Spanish",
+        "notes": "Children's Liturgy"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "",
+        "notes": ""
+      },
+      {
+        "day": "Holidays",
+        "time": "9:00 AM",
+        "language": "",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Portuguese",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 3:00-3:30 PM"
+    ],
+    "livestream_url": "https://vimeo.com/1126973817/a6e7ce296b",
+    "lat": 37.3475076,
+    "lng": -121.9430429
+  },
+  {
+    "name": "Saint Cyprian Parish",
+    "website": "http://www.saintcyprian.org",
+    "address": "195 Leota Ave",
+    "city": "Sunnyvale",
+    "zip": "94086",
+    "phone": "408-739-8506",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": "Novena to Our Lady of Perpetual Help after Mass"
+      },
+      {
+        "day": "Friday",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": "First Fridays: Anointing of the Sick during Mass"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Sunday 9:30 AM before 10:00 AM Mass",
+      "Friday 6:30 PM to 7:30 PM (Spanish)",
+      "Saturday 4:00 PM before 5:00 PM Mass"
+    ],
+    "livestream_url": null,
+    "lat": 37.3807041,
+    "lng": -122.0500233
+  },
+  {
+    "name": "Saint Elizabeth of Portugal Parish",
+    "website": "https://stelizabethmilpitas.org/",
+    "address": "750 Sequoia Dr.",
+    "city": "Milpitas",
+    "zip": "95035",
+    "phone": "408-262-8100",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "Livestreaming"
+      },
+      {
+        "day": "Saturday",
+        "time": "6:00 PM",
+        "language": "Vietnamese",
+        "notes": "Livestreaming"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "3:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Daily",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "First Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Healing Mass"
+      },
+      {
+        "day": "First Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "First Friday",
+        "time": "6:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Vietnamese",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday after 8:30 AM Mass",
+      "Weekdays by appointment"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCDUVrQYEZgUkR4zAqMpt9Pg",
+    "lat": 37.426588,
+    "lng": -121.8707231
+  },
+  {
+    "name": "Saint Frances Cabrini Parish",
+    "website": "http://www.sfcabrini.org",
+    "address": "15333 Woodard Rd.",
+    "city": "San Jose",
+    "zip": "95124",
+    "phone": "408-879-1120",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Daily Mass"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "Assyrian",
+        "notes": "Bilingual"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Good Friday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Celebration of the Lord's Passion"
+      },
+      {
+        "day": "Good Friday",
+        "time": "7:00 PM",
+        "language": "Assyrian",
+        "notes": "Bilingual Celebration of the Lord's Passion"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Mass of the Lord's Supper"
+      },
+      {
+        "day": "Holy Saturday",
+        "time": "8:00 PM",
+        "language": "English",
+        "notes": "Easter Vigil Mass"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "12:00 PM",
+        "language": "Assyrian",
+        "notes": "Bilingual"
+      }
+    ],
+    "languages": [
+      "English",
+      "Assyrian",
+      "Vietnamese"
+    ],
+    "confession_times": [
+      "Friday after 8:30 AM Mass",
+      "Saturday after 8:30 AM Mass",
+      "Saturday 3:30 PM - 4:30 PM",
+      "Sunday 11:00 AM - 12:00 PM"
+    ],
+    "livestream_url": null,
+    "lat": 37.2610653,
+    "lng": -121.9372592
+  },
+  {
+    "name": "Saint Francis of Assisi Parish",
+    "website": "http://www.sfoasj.com/",
+    "address": "5111 San Felipe Rd.",
+    "city": "San Jose",
+    "zip": "95135",
+    "phone": "408-223-1562",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "Villages Cribari Auditorium"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "2:00 PM",
+        "language": "Spanish",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Sunday",
+        "time": "6:00 PM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "language": "English",
+        "notes": "OLPH Novena at 6:30pm & Mass at 7:00pm"
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Vietnamese"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.2935396,
+    "lng": -121.7685375
+  },
+  {
+    "name": "Saint John the Baptist Parish",
+    "website": "http://www.sjbparish.org",
+    "address": "350 South Abel St.",
+    "city": "Milpitas",
+    "zip": "95035",
+    "phone": "408-262-2546",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Tagalog",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "language": "English",
+        "notes": "Devotion to Mother of Perpetual Help, Rosary, Novena Mass"
+      },
+      {
+        "day": "First Friday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Holy Day Eve",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Day",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Daily",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": "Rosary and Divine Mercy Chaplet"
+      }
+    ],
+    "languages": [
+      "English",
+      "Tagalog",
+      "Vietnamese"
+    ],
+    "confession_times": [
+      "Saturday 3:00 PM",
+      "By appointment"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCmSW8sldui7sTy-GHx_SSGg",
+    "lat": 37.4258634,
+    "lng": -121.9076796
+  },
+  {
+    "name": "Saint John Vianney Parish",
+    "website": "https://sjvnews.net/",
+    "address": "4600 Hyland Ave",
+    "city": "San Jose",
+    "zip": "95127",
+    "phone": "408-258-7832",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Mass in the Church - Also Live-Streamed"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "Espa\u00f1ol en la Iglesia - con Transmisi\u00f3n en Espa\u00f1ol"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Mass in the Church - Also Live-Streamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "Mass in the Church - Also Live-Streamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "Spanish",
+        "notes": "Espa\u00f1ol - en la Iglesia - tambi\u00e9n es transmitida"
+      },
+      {
+        "day": "Sunday",
+        "time": "6:00 PM",
+        "language": "English",
+        "notes": "Mass in the Church - Also Live-Streamed"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Also Livestreamed"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Friday 6:45 PM to 7:45 PM - In front of the Church",
+      "Saturday 4:00 PM to 4:45 PM - In front of the Church",
+      "Friday 6:30 PM to 7:30 PM - Virtual/Bilingual"
+    ],
+    "livestream_url": null,
+    "lat": 37.3713697,
+    "lng": -121.8263676
+  },
+  {
+    "name": "Saint Joseph of Cupertino Parish",
+    "website": "https://stjosephcupertino.org/",
+    "address": "10110 North DeAnza Blvd.",
+    "city": "Cupertino",
+    "zip": "95014",
+    "phone": "408-252-7653",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Anticipated Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Chapel"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "April 2"
+      },
+      {
+        "day": "Good Friday",
+        "time": "3:00 PM",
+        "language": "English",
+        "notes": "April 3"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "8:30 PM",
+        "language": "English",
+        "notes": "April 4"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "April 5"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Children's Mass - Parish Hall, April 5"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Church, April 5"
+      },
+      {
+        "day": "Easter Monday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "April 5"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Tuesday 7:00 PM - 8:00 PM",
+      "Saturday 3:30 PM - 4:45 PM",
+      "Wednesday 9:00 AM - 12:15 PM"
+    ],
+    "livestream_url": null,
+    "lat": null,
+    "lng": null
+  },
+  {
+    "name": "Saint Joseph Parish",
+    "website": "http://www.sjpmv.org",
+    "address": "582 Hope St.",
+    "city": "Mountain View",
+    "zip": "94041",
+    "phone": "650-967-3831",
+    "mass_times": [
+      {
+        "day": "Monday-Friday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "2:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "10:00 AM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "Young Adults Mass on the First Saturday of each month"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "First, third and fourth Saturday"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Tamil",
+        "notes": "Second Saturday of every month"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "Live Stream"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": "Live Stream"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "Korean",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "2:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Korean",
+      "Tamil"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM - 5:00 PM",
+      "By appointment (call 650-967-3831)"
+    ],
+    "livestream_url": null,
+    "lat": 37.3881634,
+    "lng": -122.0810895
+  },
+  {
+    "name": "Saint Julie Billiart Parish",
+    "website": "https://stjulies-www.dsj.org/",
+    "address": "6410 Cottle Rd.",
+    "city": "San Jose",
+    "zip": "95119",
+    "phone": "408-629-3030",
+    "mass_times": [],
+    "languages": [],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.2273897,
+    "lng": -121.803284
+  },
+  {
+    "name": "Saint Justin Parish",
+    "website": "http://www.st-justin.org",
+    "address": "2655 Homestead Rd.,",
+    "city": "Santa Clara",
+    "zip": "95051",
+    "phone": "408-296-1193",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "LiveStream via YouTube"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM - 4:15 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/c/SaintJustin",
+    "lat": 37.3394602,
+    "lng": -121.9737504
+  },
+  {
+    "name": "Saint Lawrence the Martyr Parish",
+    "website": "http://www.saintlawrence.org",
+    "address": "1971 Saint Lawrence Dr.",
+    "city": "Santa Clara",
+    "zip": "95051",
+    "phone": "408-296-3000",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "In-Person"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "In-Person"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "In-Person and Live Stream"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30 PM",
+        "language": "Spanish",
+        "notes": "In-Person and Live Stream"
+      },
+      {
+        "day": "Monday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": "School Mass"
+      },
+      {
+        "day": "Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "1st Friday",
+        "time": "7:00 PM",
+        "language": "Bilingual",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "1st Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Morning Prayer - NO MORNING MASS"
+      },
+      {
+        "day": "Holy Thursday",
+        "time": "7:00 PM",
+        "language": "Bilingual",
+        "notes": "Mass of the Lord's Supper"
+      },
+      {
+        "day": "Good Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Morning Prayer - NO MASS"
+      },
+      {
+        "day": "Good Friday",
+        "time": "3:00 PM",
+        "language": "English",
+        "notes": "Liturgy of the Lord's Passion"
+      },
+      {
+        "day": "Good Friday",
+        "time": "7:00 PM",
+        "language": "Bilingual",
+        "notes": "Liturgy of the Lord's Passion"
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Easter Sunday",
+        "time": "12:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Bilingual"
+    ],
+    "confession_times": [
+      "Wednesday 4:00 PM to 5:00 PM",
+      "Saturday 9:00 AM to 10:00 AM",
+      "Saturday 3:30 PM to 4:30 PM"
+    ],
+    "livestream_url": "https://www.facebook.com/stlawrencedsj/live",
+    "lat": 37.3579874,
+    "lng": -121.9940604
+  },
+  {
+    "name": "Saint Leo the Great Parish",
+    "website": "https://stleochurchsj.org/",
+    "address": "88 Race St.",
+    "city": "San Jose",
+    "zip": "95126",
+    "phone": "408-293-3503",
+    "mass_times": [
+      {
+        "day": "Daily",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Monday-Saturday, Madonna Chapel entrance through back door"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "Spanish",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Holy Day",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Holy Day",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Day",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Day",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Day",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM - 4:30 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UCFoqpdyL6OOAROrR1weeZ-g",
+    "lat": 37.3289143,
+    "lng": -121.9113629
+  },
+  {
+    "name": "Saint Lucy Parish",
+    "website": "http://www.stlucy-campbell.org",
+    "address": "2350 Winchester Blvd.",
+    "city": "Campbell",
+    "zip": "95008",
+    "phone": "408-378-2464",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:15 PM",
+        "language": "English",
+        "notes": "Vigil Mass"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM - 5:00 PM"
+    ],
+    "livestream_url": "https://www.youtube.com/channel/UC6rhUCYSDxr8-KLwQGxB-og",
+    "lat": 37.2800407,
+    "lng": -121.9491023
+  },
+  {
+    "name": "Saint Maria Goretti Parish",
+    "website": "https://www.smgsj.org/",
+    "address": "2980 Senter Rd.",
+    "city": "San Jose",
+    "zip": "95111",
+    "phone": "408-363-2300",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "Sunday Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": "Sunday Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "Sunday Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:30 AM",
+        "language": "Vietnamese",
+        "notes": "Patio"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "12:30 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "2:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "10:00 AM",
+        "language": "Vietnamese",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:15 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "1st Friday",
+        "time": "7:00 PM",
+        "language": "Tagalog",
+        "notes": "Divine Mercy Chapel"
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "language": "Vietnamese",
+        "notes": "Vietnamese Martyr's Shrine"
+      },
+      {
+        "day": "Saturday",
+        "time": "12:15 PM",
+        "language": "Spanish",
+        "notes": "Divine Mercy Chapel"
+      }
+    ],
+    "languages": [
+      "English",
+      "Vietnamese",
+      "Spanish",
+      "Tagalog"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.2963791,
+    "lng": -121.835362
+  },
+  {
+    "name": "Saint Martin of Tours Parish",
+    "website": "http://www.stmartin.org",
+    "address": "200 O'Connor Dr.",
+    "city": "San Jose",
+    "zip": "95128",
+    "phone": "408-294-8953",
+    "mass_times": [
+      {
+        "day": "Monday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Tuesday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:10 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Thursday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "8:10 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Holy Days of Obligation",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM",
+      "By appointment in the Church"
+    ],
+    "livestream_url": null,
+    "lat": 37.3243581,
+    "lng": -121.9391667
+  },
+  {
+    "name": "Saint Martin Parish",
+    "website": "http://smswww.dsj.org/",
+    "address": "590 Central Ave",
+    "city": "Sunnyvale",
+    "zip": "94086",
+    "phone": "408-736-3725",
+    "mass_times": [],
+    "languages": [],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.3679421,
+    "lng": -122.025755
+  },
+  {
+    "name": "Saint Mary of the Assumption Croatian Mission",
+    "website": "https://croatianchurchsj.org/",
+    "address": "901 Lincoln Ave",
+    "city": "San Jose",
+    "zip": "95126",
+    "phone": "408-279-0279",
+    "mass_times": [],
+    "languages": [],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.3139301,
+    "lng": -121.905703
+  },
+  {
+    "name": "Saint Mary of the Immaculate Conception Parish",
+    "website": "http://www.stmaryslg.org/",
+    "address": "219 Bean Ave",
+    "city": "Los Gatos",
+    "zip": "95030",
+    "phone": "408-354-3726",
+    "mass_times": [
+      {
+        "day": "Monday-Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Live streamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Live streamed"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [],
+    "livestream_url": null,
+    "lat": 37.2248163,
+    "lng": -121.9849087
+  },
+  {
+    "name": "Saint Mary Parish",
+    "website": "http://smpgilroy.org/",
+    "address": "11 First St.",
+    "city": "Gilroy",
+    "zip": "95020",
+    "phone": "408-847-5151",
+    "mass_times": [
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": "livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "1:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 PM",
+        "language": "Spanish",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:10 PM",
+        "language": "Spanish",
+        "notes": ""
+      },
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "language": "Bilingual",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish",
+      "Bilingual"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM",
+      "By appointment"
+    ],
+    "livestream_url": null,
+    "lat": 37.0149417,
+    "lng": -121.5732112
+  },
+  {
+    "name": "Saint Nicholas Church",
+    "website": "https://stnicholasandstwilliam.org/",
+    "address": "473 Lincoln Ave, Los Altos",
+    "city": "Los Altos",
+    "zip": "94022",
+    "phone": "650-948-2158",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "St. William Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "St. William Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "St. William Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "St. William Church"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "French",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "St. Nicholas Church"
+      }
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "confession_times": [
+      "Wednesday 6:00 PM to 7:00 PM at St. Nicholas Church",
+      "Saturday 2:30 PM to 3:30 PM at St. William Church"
+    ],
+    "livestream_url": "https://www.youtube.com/@snswparish",
+    "lat": 37.374254,
+    "lng": -122.1166699
+  },
+  {
+    "name": "Saint Simon Parish",
+    "website": "https://stsimon.church/",
+    "address": "1860 Grant Rd.",
+    "city": "Los Altos",
+    "zip": "94024",
+    "phone": "650-880-1401",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Livestreamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:15 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": "Daily Mass (exception on holidays when Parish Office is closed)"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Daily Mass Livestreamed"
+      },
+      {
+        "day": "Holy Days",
+        "time": "6:30 AM",
+        "language": "English",
+        "notes": "Monday-Saturday"
+      },
+      {
+        "day": "Holy Days",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "Sunday"
+      },
+      {
+        "day": "Holy Days",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": "Monday-Saturday"
+      },
+      {
+        "day": "Holy Days",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "Sunday"
+      },
+      {
+        "day": "Holy Days",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:00 PM",
+      "By appointment - contact Parish Priest or call 650-880-1401"
+    ],
+    "livestream_url": "https://www.youtube.com/@stsimonparish/streams",
+    "lat": 37.3471125,
+    "lng": -122.078628
+  },
+  {
+    "name": "Saint Thomas Aquinas",
+    "website": "http://www.paloaltocatholic.net/",
+    "address": "3290 Middlefield Rd.",
+    "city": "Palo Alto",
+    "zip": "94036",
+    "phone": "650-494-2496",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Vigil at Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "language": "English",
+        "notes": "at Saint Thomas Aquinas"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Spanish",
+        "notes": "at Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": "at Saint Albert the Great"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM",
+        "language": "English",
+        "notes": "at Our Lady of the Rosary"
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Gregorian Mass at Saint Thomas Aquinas"
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "at Saint Albert the Great"
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:15 AM",
+        "language": "English",
+        "notes": "during school year at Saint Albert the Great"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "12:15 PM",
+        "language": "English",
+        "notes": "at Saint Thomas Aquinas"
+      }
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "confession_times": [
+      "Saturday 11:30 AM at Saint Thomas Aquinas",
+      "Saturday 4:30 PM at Saint Albert the Great"
+    ],
+    "livestream_url": null,
+    "lat": 37.428652,
+    "lng": -122.121937
+  },
+  {
+    "name": "Saint Thomas of Canterbury Parish",
+    "website": "https://www.stthomassj.org",
+    "address": "1522 McCoy Ave",
+    "city": "San Jose",
+    "zip": "95130",
+    "phone": "408-378-1595",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:15 PM",
+        "language": "English",
+        "notes": "Live Streamed"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:45 PM - 5:00 PM",
+      "by appointment"
+    ],
+    "livestream_url": "https://youtube.com/channel/UCljtOng07VYCcTYQzaw-kZA",
+    "lat": 37.2760454,
+    "lng": -121.9795901
+  },
+  {
+    "name": "Saint Victor",
+    "website": "https://www.stvictorchurch.org/",
+    "address": "3108 Sierra Rd.",
+    "city": "San Jose",
+    "zip": "95132",
+    "phone": "408-251-7055",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 AM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Indoor and Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "9:15 AM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Sunday",
+        "time": "10:45 AM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:15 PM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Indoor"
+      },
+      {
+        "day": "Monday-Saturday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "Mother of Perpetual Help Novena and Rosary"
+      },
+      {
+        "day": "Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": "First Friday Mass & Exposition of the Blessed Sacrament"
+      },
+      {
+        "day": "Friday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": "First Friday Mass with Benediction & Reposition of the Blessed Sacrament"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 3:30 PM - 4:30 PM"
+    ],
+    "livestream_url": null,
+    "lat": 37.3973661,
+    "lng": -121.8506547
+  },
+  {
+    "name": "Saint William Church",
+    "website": "https://www.stnicholasandwilliam.org/",
+    "address": "611 South El Monte Rd.",
+    "city": "Los Altos",
+    "zip": "94022",
+    "phone": "650-559-2080",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "4:00 PM",
+        "language": "English",
+        "notes": "Anticipated"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:00 AM",
+        "language": "English",
+        "notes": "Livestream"
+      },
+      {
+        "day": "Sunday",
+        "time": "12:00 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "English",
+        "notes": "Youth"
+      },
+      {
+        "day": "Sunday",
+        "time": "5:00 PM",
+        "language": "French",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "8:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Monday-Friday",
+        "time": "12:10 PM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English",
+      "French"
+    ],
+    "confession_times": [
+      "Saturday 2:30 PM to 3:30 PM at St. William Church",
+      "Wednesday 6:00 PM to 6:45 PM at St. Nicholas Church",
+      "By appointment"
+    ],
+    "livestream_url": "https://www.youtube.com/@snswparish",
+    "lat": 37.3589372,
+    "lng": -122.1268366
+  },
+  {
+    "name": "San Jose Chinese Catholic Mission",
+    "website": "https://sjccm.com",
+    "address": "941 Lexington Street",
+    "city": "Santa Clara",
+    "zip": "95050",
+    "phone": "(408) 758-8917",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "7:45 AM",
+        "language": "Mandarin",
+        "location": "Ascension Church, 12033 Miller Ave. Saratoga, CA",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "language": "Mandarin",
+        "location": "Jeanne D'Arc Manor, 85 S. 5th St. San Jose, CA",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "1:30 PM",
+        "language": "Cantonese",
+        "location": "St. Clare's Church, 941 Lexington St., Santa Clara, CA",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "3:00 PM",
+        "language": "Mandarin",
+        "location": "St. Clare's Church, 941 Lexington St., Santa Clara, CA",
+        "notes": "Livestreamed on website and Zoom 732-732-7732"
+      },
+      {
+        "day": "Sunday",
+        "time": "4:30 PM",
+        "language": "English",
+        "location": "St. Clare's Church, 941 Lexington St., Santa Clara, CA",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "Mandarin",
+      "Cantonese",
+      "English"
+    ],
+    "confession_times": [
+      "First Saturday of each month, 7:30-8:30 PM at St. Clare Church (during Adoration)",
+      "Saturday morning 7:45 AM after Mass at Ascension Church"
+    ],
+    "livestream_url": "https://youtu.be/nDZfQ094hQg",
+    "lat": 37.3482989,
+    "lng": -121.9431494
+  },
+  {
+    "name": "Santa Teresa Parish",
+    "website": "http://SantaTeresaChurch.com",
+    "address": "794 Calero Ave",
+    "city": "San Jose",
+    "zip": "95123",
+    "phone": "408-629-7777",
+    "mass_times": [
+      {
+        "day": "Saturday",
+        "time": "5:30 PM",
+        "language": "English",
+        "notes": "Vigil"
+      },
+      {
+        "day": "Sunday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Sunday",
+        "time": "11:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Tuesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Thursday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      },
+      {
+        "day": "Friday",
+        "time": "8:30 AM",
+        "language": "English",
+        "notes": ""
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "confession_times": [
+      "Saturday 4:30 PM to 5:00 PM"
+    ],
+    "livestream_url": "https://www.youtube.com",
+    "lat": 37.2427472,
+    "lng": -121.8475472
+  }
+]
