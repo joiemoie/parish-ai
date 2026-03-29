@@ -11,18 +11,6 @@ export default function Header() {
           </span>
         </div>
 
-        {/* Right: nav */}
-        <nav className="hidden md:flex items-center gap-8">
-          {["Parishes", "Mass Times", "Sacraments", "About"].map((item) => (
-            <a
-              key={item}
-              href="#"
-              className="font-display text-cream-muted hover:text-gold text-xs tracking-[0.2em] uppercase transition-colors duration-200"
-            >
-              {item}
-            </a>
-          ))}
-        </nav>
       </div>
     </header>
   );

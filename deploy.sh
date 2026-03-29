@@ -12,7 +12,7 @@ ssh "$SERVER" "
   set -e
   cd $APP_DIR
   git pull origin main
-  npm install --omit=dev
+  npm install
   npm run build
   pm2 restart parish-ai
   echo '✓ Done'
